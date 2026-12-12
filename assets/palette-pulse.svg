@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" width="960" height="64" role="img" aria-label="8 Drink Color Themes">
+  <rect width="960" height="64" rx="16" fill="#06070d"/>
+  <line x1="80" y1="32" x2="880" y2="32" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+
+  <!-- 8 Animated Beverage Theme Orbs -->
+  <g font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#cbd5e1" text-anchor="middle">
+    <circle cx="90" cy="24" r="9" fill="#2563eb"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle>
+    <text x="90" y="50">Pepsi</text>
+
+    <circle cx="201" cy="24" r="9" fill="#4f76ff"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <text x="201" y="50">Red Bull</text>
+
+    <circle cx="312" cy="24" r="9" fill="#f97316"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <text x="312" y="50">Fanta</text>
+
+    <circle cx="423" cy="24" r="9" fill="#10b981"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+    <text x="423" y="50">Sprite</text>
+
+    <circle cx="534" cy="24" r="9" fill="#e31823"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <text x="534" y="50">Coca-Cola</text>
+
+    <circle cx="645" cy="24" r="9" fill="#84cc16"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <text x="645" y="50">Mtn Dew</text>
+
+    <circle cx="756" cy="24" r="9" fill="#f59e0b"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="1.8s" repeatCount="indefinite"/></circle>
+    <text x="756" y="50">Gorilla</text>
+
+    <circle cx="870" cy="24" r="9" fill="#38bdf8"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="2.1s" repeatCount="indefinite"/></circle>
+    <text x="870" y="50">Water</text>
+  </g>
+</svg>

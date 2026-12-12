@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="Animated footer divider">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="25%" stop-color="#f97316"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="75%" stop-color="#e31823"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+      <animate attributeName="x1" values="0%;100%;0%" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;200%;100%" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="84" rx="16" fill="#05060b"/>
+  <path d="M0,48 Q300,14 600,48 T1200,48" fill="none" stroke="url(#waveGrad)" stroke-width="2.5" stroke-opacity="0.75">
+    <animate attributeName="d" values="M0,48 Q300,14 600,48 T1200,48;M0,44 Q300,74 600,44 T1200,44;M0,48 Q300,14 600,48 T1200,48" dur="6s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0,58 Q300,80 600,58 T1200,58" fill="none" stroke="url(#waveGrad)" stroke-width="1.5" stroke-opacity="0.35">
+    <animate attributeName="d" values="M0,58 Q300,80 600,58 T1200,58;M0,54 Q300,26 600,54 T1200,54;M0,58 Q300,80 600,58 T1200,58" dur="6s" repeatCount="indefinite"/>
+  </path>
+</svg>
